@@ -11,9 +11,10 @@ Project sederhana dengan HTML, CSS, dan JavaScript untuk mendemonstrasikan pipel
 - Pipeline GitHub Actions untuk CI
 
 ## 📦 Struktur Project
+```
 ├── index.html
 ├── style.css
 ├── script.js
 └── .github/
-└── workflows/
-└── ci.yml
+    └── workflows/
+        └── ci.yml
